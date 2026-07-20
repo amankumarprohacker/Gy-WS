@@ -1,0 +1,63 @@
+{
+  "name": "gyws-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gy WS - Gyan Work Space Frontend",
+  "author": "Gyanendra Gaurav",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0",
+    "axios": "^1.6.0",
+    "@emotion/react": "^11.11.0",
+    "@emotion/styled": "^11.11.0",
+    "@mui/material": "^5.14.0",
+    "@mui/icons-material": "^5.14.0",
+    "@mui/base": "^5.0.0-alpha.150",
+    "framer-motion": "^10.16.0",
+    "recharts": "^2.8.0",
+    "react-query": "^3.39.3",
+    "react-hook-form": "^7.48.0",
+    "zustand": "^4.4.7",
+    "socket.io-client": "^4.6.0",
+    "react-markdown": "^9.0.0",
+    "react-syntax-highlighter": "^15.5.0",
+    "react-avatar": "^4.1.0",
+    "react-toastify": "^9.1.3",
+    "react-draggable": "^4.4.6",
+    "react-resizable": "^3.0.5",
+    "react-tsparticles": "^2.12.0",
+    "@tsparticles/engine": "^3.0.0",
+    "@tsparticles/react": "^3.0.0",
+    "canvas-confetti": "^1.9.0",
+    "howler": "^2.2.3"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@vitejs/plugin-react": "^4.2.0",
+    "vite": "^5.0.0",
+    "eslint": "^8.53.0",
+    "eslint-plugin-react": "^7.33.2"
+  },
+  "proxy": "http://localhost:8000",
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "homepage": "http://localhost:3000"
+}

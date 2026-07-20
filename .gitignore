@@ -1,0 +1,88 @@
+# Gy WS - Git Ignore File
+
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+go.sum
+vendor/
+
+# Build outputs
+build/
+dist/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploads
+uploads/
+temp/
+tmp/
+
+# Media files (to be added separately)
+# frontend/public/gyws-logo.png
+# frontend/public/intro.mp4
+
+# C++ build
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+Makefile
+*.o
+*.obj
+
+# Go
+go.sum
+
+# Python
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Package locks
+package-lock.json
+yarn.lock
+
+# Secrets
+secrets/
+*.key
+*.pem
+*.p12
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Misc
+*.bak
+*.backup
+*.tmp

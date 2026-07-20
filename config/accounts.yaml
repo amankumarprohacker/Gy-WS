@@ -1,0 +1,16 @@
+# Gy WS Premium Accounts Configuration
+# Developer: Gyanendra Gaurav
+# Format: email: category
+
+# Developer Account
+gyanendradev@gyol.com: developer
+
+# Ultra Accounts
+kartik@gyol.com: ultra
+rajesh@gyol.com: ultra
+shivam@gyol.com: ultra
+
+# Premium Accounts (can be added here)
+# premium@example.com: premium
+
+# Regular Users (no entry needed, defaults to 'user')

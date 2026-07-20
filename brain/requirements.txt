@@ -1,0 +1,72 @@
+# Gy WS AI Brain - Python Dependencies
+# Python 3.11.6 required
+
+# Core dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0.post1
+httpx==0.25.2
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# AI/ML dependencies
+ollama==0.1.14
+transformers==4.36.0
+torch==2.1.2
+numpy==1.26.2
+
+# Image/Video generation
+Pillow==10.1.0
+pillow-avif==1.4.2
+opencv-python==4.8.1.78
+
+# PDF/PPT generation
+python-pptx==0.6.23
+reportlab==4.0.7
+weasyprint==60.2
+
+# Data processing
+pandas==2.1.3
+numpy==1.26.2
+openpyxl==3.1.2
+
+# Utilities
+python-dotenv==1.0.0
+pyyaml==6.0.1
+requests==2.31.0
+aiofiles==23.3.1
+python-multipart==0.0.6
+
+# Async support
+asyncio==3.4.3
+aiosqlite==0.19.0
+
+# Logging
+loguru==0.7.2
+
+# Date/Time
+python-dateutil==2.8.2
+
+# Validation
+cerberus==1.3.5
+
+# JSON/XML processing
+xmltodict==0.13.0
+jsonpath-ng==1.6.1
+
+# Web scraping (for web search tool)
+beautifulsoup4==4.12.2
+lxml==4.9.3
+selenium==4.15.2
+
+# Translation
+deep-translator==1.11.4
+
+# Code generation
+pygments==2.16.1
+
+# Monitoring
+psutil==5.9.6
+
+# Security
+cryptography==41.0.7
+bcrypt==4.1.2

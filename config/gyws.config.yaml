@@ -1,0 +1,181 @@
+# Gy WS - Gyan Work Space Configuration
+# Developer: Gyanendra Gaurav
+
+# Application Settings
+app:
+  name: "Gy WS"
+  full_name: "Gyan Work Space"
+  version: "1.0.0"
+  environment: "development"
+  debug: true
+  port: 3000
+  host: "localhost"
+
+# Backend Services
+backend:
+  cpp_backend:
+    port: 8080
+    enabled: true
+    security:
+      encryption: true
+      rate_limiting: true
+      max_requests_per_minute: 100
+    
+  go_backend:
+    port: 8000
+    enabled: true
+    cors:
+      allowed_origins: ["*"]
+      allowed_methods: ["GET", "POST", "PUT", "DELETE"]
+    
+  auth_service:
+    port: 9000
+    enabled: true
+    session_timeout: 7d
+
+# AI Brain Configuration
+brain:
+  service_port: 5000
+  model: "llama2:7b"
+  ollama_url: "http://localhost:11434"
+  max_tokens: 100000
+  temperature: 0.7
+  top_p: 0.9
+  
+  tools:
+    - chat
+    - image_generation
+    - video_generation
+    - pdf_generation
+    - ppt_generation
+    - code_generation
+    - data_analysis
+    - web_search
+    - translation
+
+# Database Configuration
+database:
+  type: "sqlite"
+  path: "database/gyws.db"
+  backup:
+    enabled: true
+    interval: 24h
+    path: "database/backups/"
+  
+  redis:
+    enabled: false
+    host: "localhost"
+    port: 6379
+
+# Authentication Settings
+auth:
+  providers:
+    - local
+    - google
+    - microsoft
+  
+  google:
+    client_id: "${GOOGLE_CLIENT_ID}"
+    client_secret: "${GOOGLE_CLIENT_SECRET}"
+    redirect_url: "http://localhost:8000/auth/google/callback"
+  
+  microsoft:
+    client_id: "${MICROSOFT_CLIENT_ID}"
+    client_secret: "${MICROSOFT_CLIENT_SECRET}"
+    redirect_url: "http://localhost:8000/auth/microsoft/callback"
+  
+  jwt:
+    secret: "your-jwt-secret-key"
+    expiry: 7d
+  
+  rate_limiting:
+    login_attempts: 5
+    lockout_duration: 15m
+
+# Security Settings
+security:
+  encryption:
+    enabled: true
+    algorithm: "AES-256-CBC"
+  
+  password_hashing:
+    algorithm: "SHA-256"
+    salt_length: 32
+  
+  firewall:
+    enabled: true
+    blocked_ips: []
+    allowed_ips: []
+  
+  rate_limiting:
+    enabled: true
+    requests_per_minute: 100
+  
+  xss_protection: true
+  csrf_protection: true
+  sql_injection_protection: true
+
+# Games Configuration
+games:
+  enabled: true
+  categories:
+    - arcade
+    - puzzle
+    - strategy
+    - action
+    - sports
+    - racing
+    - board
+  leaderboard:
+    enabled: true
+    max_entries: 100
+
+# Frontend Configuration
+frontend:
+  title: "Gy WS - Gyan Work Space"
+  theme: "dark"
+  animations: true
+  particles: true
+  
+  features:
+    chat: true
+    tools: true
+    games: true
+    developer_console: true
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  handlers:
+    - file
+    - console
+  
+  files:
+    - path: "logs/app.log"
+      level: "INFO"
+    - path: "logs/error.log"
+      level: "ERROR"
+    - path: "logs/brain.log"
+      level: "INFO"
+    - path: "logs/database.log"
+      level: "INFO"
+
+# Storage
+storage:
+  type: "local"
+  upload_path: "uploads/"
+  max_file_size: 10MB
+  allowed_extensions:
+    - .jpg
+    - .jpeg
+    - .png
+    - .gif
+    - .pdf
+    - .docx
+    - .pptx
+    - .txt
+    - .csv
+    - .json
+    - .xml
+    - .yaml
