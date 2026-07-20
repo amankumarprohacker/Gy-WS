@@ -1,7 +1,5 @@
 # ⚡ Gy WS - Gyan Work Space
 
-echo "# Gy-WS" >> README.md
-
 **The World's Most Powerful AI Platform**
 
 Developed by **Gyanendra Gaurav** from Bihar, India.
